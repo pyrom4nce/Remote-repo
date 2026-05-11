@@ -1,0 +1,7 @@
+proc		/proc			proc	nosuid,noexec,gid=proc				0 0
+devpts		/dev/pts		devpts  nosuid,noexec,gid=tty,mode=620,ptmxmode=0666	0 0
+tmpfs		/tmp			tmpfs	nosuid						0 0
+UUID=4e971c3c-92a0-46ba-8df0-4a5029077a1d	/	ext4	relatime	1	1
+UUID=F9D0-1DAD	/boot/efi	vfat	umask=0,quiet,showexec,iocharset=utf8,codepage=866	1	2
+UUID=a0b66890-cc40-4b5e-9fdb-22f56efc679d	swap	swap	defaults	0	0
+/dev/sr0	/media/ALTLinux	udf,iso9660	ro,noauto,user,utf8,nofail,comment=x-gvfs-show	0 0
